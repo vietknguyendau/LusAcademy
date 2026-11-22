@@ -1,0 +1,95 @@
+{
+  "common": {
+    "appName": "LU's Academy",
+    "tagline": "Học. Luyện tập. Thành thạo.",
+    "signOut": "Đăng xuất",
+    "language": "Ngôn ngữ",
+    "tryAgain": "Đã có lỗi xảy ra. Vui lòng thử lại.",
+    "tooMany": "Bạn đã thử quá nhiều lần. Vui lòng đợi vài phút rồi thử lại."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "me": "Tôi",
+    "overview": "Tổng quan",
+    "invite": "Mời"
+  },
+  "login": {
+    "title": "Đăng nhập",
+    "subtitle": "Dùng số điện thoại mà quản lý đã đăng ký cho bạn.",
+    "phoneLabel": "Số điện thoại di động",
+    "phoneHint": "Chúng tôi sẽ nhắn cho bạn mã gồm 6 chữ số.",
+    "sendCode": "Gửi mã cho tôi",
+    "codeLabel": "Mã 6 chữ số",
+    "codeSent": "Chúng tôi đã nhắn mã đến {phone}.",
+    "verify": "Đăng nhập",
+    "changeNumber": "Dùng số khác",
+    "invalidPhone": "Vui lòng nhập số điện thoại hợp lệ.",
+    "invalidCode": "Mã không đúng. Vui lòng kiểm tra và thử lại.",
+    "notInvited": "Không thể đăng nhập bằng số này. Bạn là nhân viên mới? Hãy nhờ quản lý gửi lời mời."
+  },
+  "invite": {
+    "title": "Bạn được mời",
+    "greeting": "Chào {name}! {org} mời bạn tham gia ứng dụng đào tạo.",
+    "phoneLabel": "Số điện thoại di động của bạn",
+    "phoneMustMatch": "Dùng số có hai số cuối là {digits}.",
+    "sendCode": "Gửi mã cho tôi",
+    "verify": "Tham gia",
+    "phoneMismatch": "Lời mời này dành cho số điện thoại khác.",
+    "alreadyClaimed": "Lời mời này đã được dùng trên điện thoại khác. Hãy nhờ quản lý gửi lời mời mới.",
+    "expired": "Lời mời đã hết hạn. Hãy nhờ quản lý gửi lời mời mới.",
+    "used": "Lời mời này đã được sử dụng. Nếu là của bạn, chỉ cần đăng nhập.",
+    "revoked": "Lời mời đã bị hủy. Hãy nhờ quản lý gửi lời mời mới.",
+    "notFound": "Không tìm thấy lời mời. Hãy kiểm tra đường dẫn hoặc hỏi quản lý.",
+    "goToSignIn": "Đến trang đăng nhập"
+  },
+  "noAccess": {
+    "title": "Bạn đã đăng nhập nhưng chưa thuộc nhóm nào",
+    "body": "Hãy nhờ quản lý gửi lời mời, rồi mở lời mời trên điện thoại này."
+  },
+  "learn": {
+    "welcome": "Chào mừng trở lại, {name}",
+    "setupTitle": "Kế hoạch đào tạo của bạn đang được chuẩn bị",
+    "setupBody": "Các khóa học quản lý giao cho bạn sẽ hiện ở đây."
+  },
+  "manage": {
+    "welcome": "Chào {name}",
+    "subtitle": "{org} · {role}",
+    "inviteCardTitle": "Thêm người vào nhóm",
+    "inviteCardBody": "Tạo lời mời và để họ quét mã QR bằng điện thoại.",
+    "invite": "Mời người mới",
+    "comingSoon": "Tiến độ của nhóm, đào tạo quá hạn và đánh giá sẽ có trong các giai đoạn tiếp theo."
+  },
+  "roles": {
+    "owner": "Chủ",
+    "manager": "Quản lý",
+    "employee": "Nhân viên"
+  },
+  "inviteForm": {
+    "title": "Mời người mới",
+    "fullName": "Họ và tên",
+    "phone": "Số điện thoại (không bắt buộc)",
+    "phoneHint": "Nếu nhập, chỉ số này mới có thể nhận lời mời.",
+    "role": "Vai trò",
+    "locations": "Cửa hàng",
+    "jobRoles": "Vị trí công việc",
+    "noJobRoles": "Chưa có vị trí công việc.",
+    "language": "Ngôn ngữ của họ",
+    "create": "Tạo lời mời",
+    "creating": "Đang tạo…",
+    "readyTitle": "Lời mời cho {name} đã sẵn sàng",
+    "scan": "Hãy để họ quét mã này bằng camera điện thoại.",
+    "copy": "Sao chép đường dẫn",
+    "copied": "Đã sao chép",
+    "text": "Gửi bằng tin nhắn",
+    "textBody": "Bạn được mời tham gia LU's Academy. Mở đường dẫn này để tham gia:",
+    "expires": "Chỉ dùng một lần. Hết hạn {date}.",
+    "another": "Mời người khác",
+    "nameRequired": "Vui lòng nhập tên.",
+    "invalidPhone": "Nhập số điện thoại hợp lệ hoặc để trống.",
+    "locationRequired": "Chọn ít nhất một cửa hàng."
+  },
+  "me": {
+    "title": "Tài khoản của tôi",
+    "saved": "Đã lưu"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "common": {
+    "appName": "LU's Academy",
+    "tagline": "Learn. Practice. Master.",
+    "signOut": "Sign out",
+    "language": "Language",
+    "tryAgain": "Something went wrong. Please try again.",
+    "tooMany": "Too many tries. Please wait a few minutes and try again."
+  },
+  "nav": {
+    "home": "Home",
+    "me": "Me",
+    "overview": "Overview",
+    "invite": "Invite"
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Use the mobile number your manager set up for you.",
+    "phoneLabel": "Mobile number",
+    "phoneHint": "We'll text you a 6-digit code.",
+    "sendCode": "Text me a code",
+    "codeLabel": "6-digit code",
+    "codeSent": "We texted a code to {phone}.",
+    "verify": "Sign in",
+    "changeNumber": "Use a different number",
+    "invalidPhone": "Enter a valid mobile number.",
+    "invalidCode": "That code didn't work. Check it and try again.",
+    "notInvited": "We couldn't sign in with that number. New here? Ask your manager for an invite."
+  },
+  "invite": {
+    "title": "You're invited",
+    "greeting": "Hi {name}! {org} invited you to their training app.",
+    "phoneLabel": "Your mobile number",
+    "phoneMustMatch": "Use the number ending in {digits}.",
+    "sendCode": "Text me a code",
+    "verify": "Join",
+    "phoneMismatch": "This invite is for a different phone number.",
+    "alreadyClaimed": "This invite was already started on another phone. Ask your manager for a new one.",
+    "expired": "This invite has expired. Ask your manager for a new one.",
+    "used": "This invite was already used. If it's yours, just sign in.",
+    "revoked": "This invite was cancelled. Ask your manager for a new one.",
+    "notFound": "We couldn't find this invite. Check the link or ask your manager.",
+    "goToSignIn": "Go to sign in"
+  },
+  "noAccess": {
+    "title": "You're signed in, but not on a team yet",
+    "body": "Ask your manager to send you an invite, then open it on this phone."
+  },
+  "learn": {
+    "welcome": "Welcome back, {name}",
+    "setupTitle": "Your training plan is being set up",
+    "setupBody": "Courses your manager assigns will show up here."
+  },
+  "manage": {
+    "welcome": "Hi {name}",
+    "subtitle": "{org} · {role}",
+    "inviteCardTitle": "Bring someone onto the team",
+    "inviteCardBody": "Create an invite and let them scan the QR code with their phone.",
+    "invite": "Invite someone",
+    "comingSoon": "Team progress, overdue training and evaluations arrive in the next phases."
+  },
+  "roles": {
+    "owner": "Owner",
+    "manager": "Manager",
+    "employee": "Employee"
+  },
+  "inviteForm": {
+    "title": "Invite someone",
+    "fullName": "Full name",
+    "phone": "Mobile number (optional)",
+    "phoneHint": "If you add it, only this number can accept the invite.",
+    "role": "Role",
+    "locations": "Locations",
+    "jobRoles": "Job roles",
+    "noJobRoles": "No job roles yet.",
+    "language": "Their language",
+    "create": "Create invite",
+    "creating": "Creating…",
+    "readyTitle": "Invite ready for {name}",
+    "scan": "Have them scan this code with their phone camera.",
+    "copy": "Copy link",
+    "copied": "Copied",
+    "text": "Send by text",
+    "textBody": "You're invited to LU's Academy. Open this link to join:",
+    "expires": "Works once. Expires {date}.",
+    "another": "Invite someone else",
+    "nameRequired": "Enter their name.",
+    "invalidPhone": "Enter a valid mobile number or leave it blank.",
+    "locationRequired": "Choose at least one location."
+  },
+  "me": {
+    "title": "My account",
+    "saved": "Saved"
+  }
+}

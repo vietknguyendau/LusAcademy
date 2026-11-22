@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/*
+ * LU's Academy design tokens.
+ * Palette sampled from the LU's logo (navy / brick / mustard) on a warm cream base.
+ * Tenant branding can override --brand-* later for other restaurants.
+ */
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-navy-950: #021C2C;
+  --color-navy-900: #032A41;
+  --color-navy-800: #053C5B;   /* logo background */
+  --color-navy-700: #0B4F75;
+  --color-navy-100: #DCE8EF;
+
+  --color-brick-700: #7A372E;
+  --color-brick-600: #95453A;  /* logo circle */
+  --color-brick-100: #F4E2DE;
+
+  --color-mustard-500: #D6B63A; /* logo letterforms */
+  --color-mustard-400: #E2C863;
+  --color-mustard-100: #F8EFCB;
+
+  --color-cream-50: #FFFCF6;
+  --color-cream-100: #FBF6EC;
+  --color-cream-200: #F1E9D8;
+
+  --color-ink: #1C2830;
+  --color-ink-muted: #56636B;
+  --color-success: #2F7D4F;
+  --color-danger: #B3261E;
+
+  --radius-card: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(2 28 44 / 0.06), 0 8px 24px -12px rgb(2 28 44 / 0.18);
+
+  --animate-rise: rise 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-cream-100 text-ink font-sans antialiased;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-mustard-500;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

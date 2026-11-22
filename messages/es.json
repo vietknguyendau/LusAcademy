@@ -1,0 +1,95 @@
+{
+  "common": {
+    "appName": "LU's Academy",
+    "tagline": "Aprende. Practica. Domina.",
+    "signOut": "Cerrar sesión",
+    "language": "Idioma",
+    "tryAgain": "Algo salió mal. Inténtalo de nuevo.",
+    "tooMany": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo."
+  },
+  "nav": {
+    "home": "Inicio",
+    "me": "Yo",
+    "overview": "Resumen",
+    "invite": "Invitar"
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "subtitle": "Usa el número de celular que tu gerente registró para ti.",
+    "phoneLabel": "Número de celular",
+    "phoneHint": "Te enviaremos un código de 6 dígitos por mensaje.",
+    "sendCode": "Envíame un código",
+    "codeLabel": "Código de 6 dígitos",
+    "codeSent": "Enviamos un código a {phone}.",
+    "verify": "Iniciar sesión",
+    "changeNumber": "Usar otro número",
+    "invalidPhone": "Ingresa un número de celular válido.",
+    "invalidCode": "Ese código no funcionó. Revísalo e inténtalo de nuevo.",
+    "notInvited": "No pudimos iniciar sesión con ese número. ¿Eres nuevo? Pide una invitación a tu gerente."
+  },
+  "invite": {
+    "title": "Estás invitado",
+    "greeting": "¡Hola, {name}! {org} te invitó a su aplicación de capacitación.",
+    "phoneLabel": "Tu número de celular",
+    "phoneMustMatch": "Usa el número que termina en {digits}.",
+    "sendCode": "Envíame un código",
+    "verify": "Unirme",
+    "phoneMismatch": "Esta invitación es para otro número de teléfono.",
+    "alreadyClaimed": "Esta invitación ya se inició en otro teléfono. Pide una nueva a tu gerente.",
+    "expired": "Esta invitación venció. Pide una nueva a tu gerente.",
+    "used": "Esta invitación ya se usó. Si es tuya, solo inicia sesión.",
+    "revoked": "Esta invitación fue cancelada. Pide una nueva a tu gerente.",
+    "notFound": "No encontramos esta invitación. Revisa el enlace o pregunta a tu gerente.",
+    "goToSignIn": "Ir a iniciar sesión"
+  },
+  "noAccess": {
+    "title": "Iniciaste sesión, pero aún no estás en un equipo",
+    "body": "Pide a tu gerente que te envíe una invitación y ábrela en este teléfono."
+  },
+  "learn": {
+    "welcome": "Bienvenido de nuevo, {name}",
+    "setupTitle": "Estamos preparando tu plan de capacitación",
+    "setupBody": "Los cursos que te asigne tu gerente aparecerán aquí."
+  },
+  "manage": {
+    "welcome": "Hola, {name}",
+    "subtitle": "{org} · {role}",
+    "inviteCardTitle": "Agrega a alguien al equipo",
+    "inviteCardBody": "Crea una invitación y deja que escanee el código QR con su teléfono.",
+    "invite": "Invitar a alguien",
+    "comingSoon": "El progreso del equipo, la capacitación atrasada y las evaluaciones llegan en las próximas fases."
+  },
+  "roles": {
+    "owner": "Dueño",
+    "manager": "Gerente",
+    "employee": "Empleado"
+  },
+  "inviteForm": {
+    "title": "Invitar a alguien",
+    "fullName": "Nombre completo",
+    "phone": "Número de celular (opcional)",
+    "phoneHint": "Si lo agregas, solo ese número podrá aceptar la invitación.",
+    "role": "Rol",
+    "locations": "Sucursales",
+    "jobRoles": "Puestos",
+    "noJobRoles": "Aún no hay puestos.",
+    "language": "Su idioma",
+    "create": "Crear invitación",
+    "creating": "Creando…",
+    "readyTitle": "Invitación lista para {name}",
+    "scan": "Pídele que escanee este código con la cámara de su teléfono.",
+    "copy": "Copiar enlace",
+    "copied": "Copiado",
+    "text": "Enviar por mensaje",
+    "textBody": "Estás invitado a LU's Academy. Abre este enlace para unirte:",
+    "expires": "Se usa una sola vez. Vence el {date}.",
+    "another": "Invitar a otra persona",
+    "nameRequired": "Ingresa su nombre.",
+    "invalidPhone": "Ingresa un número válido o déjalo en blanco.",
+    "locationRequired": "Elige al menos una sucursal."
+  },
+  "me": {
+    "title": "Mi cuenta",
+    "saved": "Guardado"
+  }
+}
