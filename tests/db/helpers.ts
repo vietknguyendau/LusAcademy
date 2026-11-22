@@ -47,12 +47,11 @@ export const asService = <T extends Row = Row>(sql: string, params?: unknown[]) 
 export const asAdmin = <T extends Row = Row>(sql: string, params?: unknown[]) =>
   run<T>(null, null, sql, params);
 
-let phoneCounter = 0;
 /** Simulates a person who has verified their phone with Supabase Auth (SMS OTP). */
 export async function createAuthUser(): Promise<{ id: string; phone: string }> {
   const id = randomUUID();
-  phoneCounter += 1;
-  const digits = `1612555${String(1000 + phoneCounter).padStart(4, "0")}`;
+  // Random 7 digits so separate test files never collide.
+  const digits = `1612${String(Math.floor(Math.random() * 1e7)).padStart(7, "0")}`;
   // Supabase stores phone numbers without the leading "+".
   await asAdmin("insert into auth.users (id, phone) values ($1, $2)", [id, digits]);
   return { id, phone: `+${digits}` };

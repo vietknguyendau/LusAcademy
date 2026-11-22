@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, LayoutDashboard, UserPlus, UserRound } from "lucide-react";
+import { BookOpen, Home, LayoutDashboard, UserPlus, UserRound } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const icons = { home: Home, overview: LayoutDashboard, invite: UserPlus, me: UserRound };
+const icons = { home: Home, courses: BookOpen, overview: LayoutDashboard, invite: UserPlus, me: UserRound };
 export type NavItem = { href: string; label: string; icon: keyof typeof icons };
 
 function isActive(pathname: string, href: string) {
+  if (href === "/courses" && pathname.startsWith("/lessons/")) return true;
   return pathname === href || (href !== "/manage" && pathname.startsWith(`${href}/`));
 }
 

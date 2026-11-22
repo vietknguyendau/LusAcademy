@@ -11,7 +11,8 @@
     "home": "Inicio",
     "me": "Yo",
     "overview": "Resumen",
-    "invite": "Invitar"
+    "invite": "Invitar",
+    "courses": "Cursos"
   },
   "login": {
     "title": "Iniciar sesión",
@@ -49,7 +50,20 @@
   "learn": {
     "welcome": "Bienvenido de nuevo, {name}",
     "setupTitle": "Estamos preparando tu plan de capacitación",
-    "setupBody": "Los cursos que te asigne tu gerente aparecerán aquí."
+    "setupBody": "Los cursos que te asigne tu gerente aparecerán aquí.",
+    "overall": "Progreso general",
+    "lessonsDone": "{done} de {total} lecciones",
+    "coursesDone": "{done} de {total} cursos obligatorios completados",
+    "continue": "Continuar aprendiendo",
+    "start": "Empezar a aprender",
+    "upNext": "Lo siguiente",
+    "inProgress": "En progreso",
+    "completed": "Completados",
+    "allDone": "Estás al día. ¡Buen trabajo!",
+    "certifications": "Certificaciones",
+    "noCertifications": "Las certificaciones aparecen aquí cuando un gerente aprueba tus habilidades prácticas.",
+    "certifiedOn": "Certificado el {date}",
+    "seeAll": "Ver todos los cursos"
   },
   "manage": {
     "welcome": "Hola, {name}",
@@ -91,5 +105,43 @@
   "me": {
     "title": "Mi cuenta",
     "saved": "Guardado"
+  },
+  "courses": {
+    "title": "Cursos",
+    "empty": "Aún no hay cursos. Tu gerente agregará la capacitación pronto.",
+    "required": "Obligatorio",
+    "optional": "Opcional",
+    "assigned": "Asignado a ti",
+    "due": "Vence el {date}",
+    "overdue": "Atrasado · vencía el {date}",
+    "minutes": "{count} min",
+    "lessons": "{count, plural, one {# lección} other {# lecciones}}",
+    "locked": "Termina primero el curso anterior",
+    "lockedTitle": "Este curso está bloqueado",
+    "lockedBody": "Completa los cursos anteriores y luego regresa.",
+    "notStarted": "Sin empezar",
+    "inProgress": "{percent}% completado",
+    "completed": "Completado",
+    "start": "Empezar curso",
+    "continue": "Continuar",
+    "review": "Repasar curso",
+    "back": "Todos los cursos"
+  },
+  "lesson": {
+    "video": "Video",
+    "text": "Lectura",
+    "checklist": "Lista de verificación",
+    "quiz": "Cuestionario",
+    "done": "Listo",
+    "markComplete": "Marcar como completada",
+    "completedBadge": "Completada",
+    "watchHint": "Esta lección se completa automáticamente cuando ves casi todo el video.",
+    "checklistHint": "Marca cada punto para terminar.",
+    "quizSoon": "Los cuestionarios llegan en la próxima actualización. Puedes seguir con las demás lecciones.",
+    "previous": "Anterior",
+    "next": "Siguiente lección",
+    "finish": "Volver al curso",
+    "videoUnavailable": "No se puede reproducir este video ahora. Inténtalo más tarde o pregunta a tu gerente.",
+    "resumed": "Continuando donde lo dejaste"
   }
 }

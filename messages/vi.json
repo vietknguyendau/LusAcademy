@@ -11,7 +11,8 @@
     "home": "Trang chủ",
     "me": "Tôi",
     "overview": "Tổng quan",
-    "invite": "Mời"
+    "invite": "Mời",
+    "courses": "Khóa học"
   },
   "login": {
     "title": "Đăng nhập",
@@ -49,7 +50,20 @@
   "learn": {
     "welcome": "Chào mừng trở lại, {name}",
     "setupTitle": "Kế hoạch đào tạo của bạn đang được chuẩn bị",
-    "setupBody": "Các khóa học quản lý giao cho bạn sẽ hiện ở đây."
+    "setupBody": "Các khóa học quản lý giao cho bạn sẽ hiện ở đây.",
+    "overall": "Tiến độ tổng thể",
+    "lessonsDone": "{done}/{total} bài học",
+    "coursesDone": "Đã hoàn thành {done}/{total} khóa học bắt buộc",
+    "continue": "Tiếp tục học",
+    "start": "Bắt đầu học",
+    "upNext": "Tiếp theo",
+    "inProgress": "Đang học",
+    "completed": "Đã hoàn thành",
+    "allDone": "Bạn đã học xong tất cả. Làm tốt lắm!",
+    "certifications": "Chứng nhận",
+    "noCertifications": "Chứng nhận sẽ hiện ở đây sau khi quản lý xác nhận kỹ năng thực hành của bạn.",
+    "certifiedOn": "Được chứng nhận {date}",
+    "seeAll": "Xem tất cả khóa học"
   },
   "manage": {
     "welcome": "Chào {name}",
@@ -91,5 +105,43 @@
   "me": {
     "title": "Tài khoản của tôi",
     "saved": "Đã lưu"
+  },
+  "courses": {
+    "title": "Khóa học",
+    "empty": "Chưa có khóa học nào. Quản lý sẽ sớm thêm bài đào tạo.",
+    "required": "Bắt buộc",
+    "optional": "Tùy chọn",
+    "assigned": "Được giao cho bạn",
+    "due": "Hạn {date}",
+    "overdue": "Quá hạn · hạn là {date}",
+    "minutes": "{count} phút",
+    "lessons": "{count} bài học",
+    "locked": "Hãy hoàn thành khóa học trước đó",
+    "lockedTitle": "Khóa học này đang bị khóa",
+    "lockedBody": "Hãy hoàn thành các khóa học trước, rồi quay lại.",
+    "notStarted": "Chưa bắt đầu",
+    "inProgress": "Hoàn thành {percent}%",
+    "completed": "Đã hoàn thành",
+    "start": "Bắt đầu khóa học",
+    "continue": "Tiếp tục",
+    "review": "Xem lại khóa học",
+    "back": "Tất cả khóa học"
+  },
+  "lesson": {
+    "video": "Video",
+    "text": "Bài đọc",
+    "checklist": "Danh sách kiểm tra",
+    "quiz": "Bài kiểm tra",
+    "done": "Xong",
+    "markComplete": "Đánh dấu hoàn thành",
+    "completedBadge": "Đã hoàn thành",
+    "watchHint": "Bài học sẽ tự động hoàn thành khi bạn xem gần hết video.",
+    "checklistHint": "Đánh dấu tất cả các mục để hoàn thành.",
+    "quizSoon": "Bài kiểm tra sẽ có trong bản cập nhật tới. Bạn có thể tiếp tục các bài học khác.",
+    "previous": "Trước",
+    "next": "Bài tiếp theo",
+    "finish": "Quay lại khóa học",
+    "videoUnavailable": "Không thể phát video lúc này. Hãy thử lại sau hoặc hỏi quản lý.",
+    "resumed": "Tiếp tục từ chỗ bạn đã dừng"
   }
 }

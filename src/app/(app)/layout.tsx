@@ -13,10 +13,12 @@ export default async function AppLayout({ children }: { children: React.ReactNod
     ? [
         { href: "/manage", label: t("overview"), icon: "overview" },
         { href: "/manage/invite", label: t("invite"), icon: "invite" },
+        { href: "/courses", label: t("courses"), icon: "courses" },
         { href: "/me", label: t("me"), icon: "me" },
       ]
     : [
         { href: "/learn", label: t("home"), icon: "home" },
+        { href: "/courses", label: t("courses"), icon: "courses" },
         { href: "/me", label: t("me"), icon: "me" },
       ];
 

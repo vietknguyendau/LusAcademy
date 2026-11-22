@@ -11,7 +11,8 @@
     "home": "Home",
     "me": "Me",
     "overview": "Overview",
-    "invite": "Invite"
+    "invite": "Invite",
+    "courses": "Courses"
   },
   "login": {
     "title": "Sign in",
@@ -49,7 +50,20 @@
   "learn": {
     "welcome": "Welcome back, {name}",
     "setupTitle": "Your training plan is being set up",
-    "setupBody": "Courses your manager assigns will show up here."
+    "setupBody": "Courses your manager assigns will show up here.",
+    "overall": "Overall progress",
+    "lessonsDone": "{done} of {total} lessons",
+    "coursesDone": "{done} of {total} required courses complete",
+    "continue": "Continue learning",
+    "start": "Start learning",
+    "upNext": "Up next",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "allDone": "You're all caught up. Nice work!",
+    "certifications": "Certifications",
+    "noCertifications": "Certifications appear here after a manager signs off on your hands-on skills.",
+    "certifiedOn": "Certified {date}",
+    "seeAll": "See all courses"
   },
   "manage": {
     "welcome": "Hi {name}",
@@ -91,5 +105,43 @@
   "me": {
     "title": "My account",
     "saved": "Saved"
+  },
+  "courses": {
+    "title": "Courses",
+    "empty": "No courses yet. Your manager will add training soon.",
+    "required": "Required",
+    "optional": "Optional",
+    "assigned": "Assigned to you",
+    "due": "Due {date}",
+    "overdue": "Overdue · was due {date}",
+    "minutes": "{count} min",
+    "lessons": "{count, plural, one {# lesson} other {# lessons}}",
+    "locked": "Finish the earlier course first",
+    "lockedTitle": "This course is locked",
+    "lockedBody": "Complete the courses that come before it, then come back.",
+    "notStarted": "Not started",
+    "inProgress": "{percent}% complete",
+    "completed": "Completed",
+    "start": "Start course",
+    "continue": "Continue",
+    "review": "Review course",
+    "back": "All courses"
+  },
+  "lesson": {
+    "video": "Video",
+    "text": "Reading",
+    "checklist": "Checklist",
+    "quiz": "Quiz",
+    "done": "Done",
+    "markComplete": "Mark as complete",
+    "completedBadge": "Completed",
+    "watchHint": "This lesson completes automatically once you've watched most of the video.",
+    "checklistHint": "Check every item to finish.",
+    "quizSoon": "Quizzes open in the next update. You can continue with the other lessons.",
+    "previous": "Previous",
+    "next": "Next lesson",
+    "finish": "Back to course",
+    "videoUnavailable": "This video can't be played right now. Try again later or ask your manager.",
+    "resumed": "Picking up where you left off"
   }
 }
