@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.vercel/
+
+# Real environment files stay private; the template is allowed
+.env
+.env.*
+!.env.example
