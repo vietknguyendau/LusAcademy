@@ -29,7 +29,7 @@ Permissions are enforced in Postgres, not in the UI. **Owners** manage everythin
 
 ## Roadmap
 - **Phase 1:** Foundation, auth, roles, design system ✅
-- Phase 2: Employee dashboard, course pages, video playback, progress
+- **Phase 2:** Employee dashboard, course pages, video playback, progress ✅
 - Phase 3: Quiz engine, practical evaluations, certifications
 - Phase 4: Manager dashboard, assignments, analytics
 - Phase 5: Course builder, uploads, publishing

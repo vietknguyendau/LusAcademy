@@ -24,7 +24,7 @@ Do these steps in order. Each one says where to click. Plan on about 60–90 min
 
 ## 3. Run the database migrations
 **Option A: SQL Editor (simplest).** Open **SQL Editor → New query**. Paste each file from `supabase/migrations/` **in filename order** and click **Run** after each one:
-`0100_foundation` → `0200_curriculum` → `0300_learning` → `0400_skills` → `0500_rls` → `0600_invitations_and_security` → `0700_storage`
+`0100_foundation` → `0200_curriculum` → `0300_learning` → `0400_skills` → `0500_rls` → `0600_invitations_and_security` → `0700_storage` → `0800_progress`
 
 **Option B: Supabase CLI.**
 ```bash
