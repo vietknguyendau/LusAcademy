@@ -1,36 +1,32 @@
 ## Project objective
-Lu's Academy: employee training platform (Next.js 16 + Supabase). Milestone 2.1: fix setup docs, add env template.
+Lu's Academy: employee training platform (Next.js 16 + Supabase). Milestone 2.2: automatic pull request checks (GitHub Actions).
 
 ## Current branch and latest commit
-Working copy of main (base 23b92f4). Changes uncommitted; AgentViet handles the branch.
+Working copy of main (25ff26a). No file changes made for 2.2.
 
 ## Completed functionality
-Phase 1 (auth, roles) and Phase 2 (dashboard, courses, lessons, video player, progress RPCs in migration 0800).
+Phase 1 (auth, roles) and Phase 2 (dashboard, courses, lessons, video player, progress RPCs). 2.1 setup docs and .env.example merged.
 
 ## Current work
-2.1 done: docs and env template.
+2.2 NOT done. Creating .github/workflows/ci.yml was blocked by AgentViet's tool guard ("Automation workflows (.github/workflows) can't be changed by AgentViet").
 
 ## Recent changes
-- SETUP.md step 3 list now ends with `0800_progress`.
-- Added `.env.example` (four names, empty values, comments).
-- Added `.gitignore` (ignores .env*, keeps .env.example; node_modules, .next).
-- README roadmap: Phase 2 marked done.
-- New `src/lib/setup-docs.test.ts`: checks .env.example and that SETUP.md mentions every migration.
+Only this HANDOFF.md.
 
 ## Tests and verification results
-`npm run typecheck` passed. `npm test` passed (18 tests). `npm run test:db` not run (no throwaway Postgres).
+`npm run typecheck` passed. `npm test` passed (18 tests, 4 files). `npm run test:db` not run: no psql or Postgres in the sandbox.
 
 ## Known bugs and failed attempts
-None. SETUP.md title and step 9 still say "Phase 1".
+Write of .github/workflows/ci.yml rejected by the guard. Not worked around.
 
 ## Owner-approved decisions
-Plan for 2.1 as approved.
+Plan for 2.2: one workflow, runs on pull requests and pushes to main, Node 20+, npm ci, Postgres service on port 54329 with trust login, separate steps Typecheck / Unit tests / Database tests, read-only permissions, no secrets, psql installed only if missing.
 
 ## Research references
-SETUP.md, README.md, src/lib/env.ts.
+package.json scripts; tests/db/reset.sh (uses psql and TEST_DATABASE_ADMIN_URL, default postgres://postgres@127.0.0.1:54329).
 
 ## Next recommended action
-Update SETUP.md step 9 acceptance test with Phase 2 checks, then run test:db.
+Owner adds .github/workflows/ci.yml by hand (or lifts the restriction), then opens a PR to confirm three checks appear.
 
 ## Outstanding blockers
-None.
+Workflow files cannot be edited by AgentViet.
